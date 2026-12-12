@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Video Site</title>
+<style>
+body {
+  margin: 0;
+  padding: 18px;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+h2 { font-size: 22px; }
+video {
+  width: 100%;
+  border-radius: 12px;
+  background: #222;
+}
+.notice {
+  color: #aaa;
+  font-size: 13px;
+  text-align: right;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>MY VIDEO SITE</h2>
+  <p>18+ only · Please watch responsibly</p>
+
+  <h3>Advertisement</h3>
+  <div id="ad-player">
+    <p>Advertisement player will be connected here.</p>
+  </div>
+  <p class="notice">Sponsored content</p>
+
+  <hr>
+  <h3>Your Full Video</h3>
+
+  <video controls playsinline preload="metadata"
+    poster="YOUR-THUMBNAIL-URL">
+    <source src="YOUR-VIDEO-URL.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+  <p>Your video title</p>
+</div>
+</body>
+</html>
